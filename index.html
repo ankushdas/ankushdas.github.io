@@ -1,844 +1,433 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-  <meta name="google-site-verification" content="HbuYYxmx82KvIPdo8h5v7cFE-tOwnyKFyW3Q_FSmvyo" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="HbuYYxmx82KvIPdo8h5v7cFE-tOwnyKFyW3Q_FSmvyo">
   <title>Ankush Das</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom styles for this template -->
-  <link href="css/scrolling-nav.css" rel="stylesheet">
-
+  <meta name="description" content="Ankush Das is an assistant professor of Computer Science at Boston University working on programming languages, session types, and verification of distributed and probabilistic systems.">
+  <meta name="author" content="Ankush Das">
+  <meta property="og:title" content="Ankush Das">
+  <meta property="og:description" content="Assistant Professor of Computer Science at Boston University. Programming languages, session types, resource analysis.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ankushdas.github.io/images/web/profile.jpg">
+  <meta property="og:url" content="https://ankushdas.github.io/">
+  <link rel="canonical" href="https://ankushdas.github.io/">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link href="css/site.css" rel="stylesheet">
 </head>
-
 <body id="page-top">
 
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="mainNav">
-    <div class="container">
-      <!-- Name on the side in the nav bar -->
-      <a class="navbar-brand js-scroll-trigger" href="index.html#page-top">Ankush Das</a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
-        aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ml-auto">
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#news">News</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#publications">Publications</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#students">Students</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#teaching">Teaching</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" onclick="window.open(this.href); return false;" title="docs/CV.pdf"
-              href="docs/cv.pdf" onkeypress="window.open(this.href); return false;">CV</a>
-          </li>
-        </ul>
-      </div>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="#page-top">Ankush Das</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#students">Students</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="docs/cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
     </div>
   </nav>
 
-  <header class="bg-primary text-black">
-  </header>
-
-  <section id="about">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-10 mx-auto">
-          <h2 style="padding-bottom: 2%;">Ankush Das</h2>
-          <div class="column" style="width: 25%; float: left;">
-            <img class="img-fluid" style="padding-right: 10%; padding-top: 0%; padding-bottom: 5%"
-              src="images/profile.jpg" alt="">
-            <p>
-              <a onclick="window.open(this.href); return false;"
-                title="https://scholar.google.com/citations?user=yd-uFwMAAAAJ&hl=en"
-                href="https://scholar.google.com/citations?user=yd-uFwMAAAAJ&hl=en"
-                onkeypress="window.open(this.href); return false;" target="_blank"><img class="img-fluid"
-                  src="images/gs-logo.jpg" alt="" width="20" height="20"><span
-                  style="padding-left: 3%; font-size: smaller ; color: mediumblue;">Google Scholar</span></a>
-              <br>
-              <a onclick="window.open(this.href); return false;" title="mailto:ankushd@bu.edu"
-                href="mailto:ankushd@bu.edu" onkeypress="window.open(this.href); return false;" target="_blank"><img
-                  class="img-fluid" src="images/mail-logo.png" alt="" width="20" height="20"><span
-                  style="padding-left: 3%; font-size: smaller ; color: mediumblue;">ankushd [AT] bu [DOT] edu</span></a>
-              <br>
-              <a onclick="window.open(this.href); return false;" title="https://github.com/ankushdas"
-                href="https://github.com/ankushdas" onkeypress="window.open(this.href); return false;"
-                target="_blank"><img class="img-fluid" src="images/github-logo.png" alt="" width="20" height="20"><span
-                  style="padding-left: 3%; font-size: smaller ; color: mediumblue;">Github</span></a>
-              <br>
-              <a onclick="window.open(this.href); return false;" title="https://bitbucket.org/ankushdas/"
-                href="https://bitbucket.org/ankushdas/" onkeypress="window.open(this.href); return false;"
-                target="_blank"><img class="img-fluid" src="images/bitbucket-logo.svg" alt="" width="20"
-                  height="18"><span
-                  style="padding-left: 3%; font-size: smaller ; color: mediumblue;">Bitbucket</span></a>
-              <br>
-              <a onclick="window.open(this.href); return false;"
-                title="https://www.researchgate.net/profile/Ankush_Das3"
-                href="https://www.researchgate.net/profile/Ankush_Das3"
-                onkeypress="window.open(this.href); return false;" target="_blank"><img class="img-fluid"
-                  src="images/rg-logo.png" alt="" width="20" height="18"><span
-                  style="padding-left: 3%; font-size: smaller ; color: mediumblue;">ResearchGate</span></a>
-              <br>
-              <img class="img-fluid" src="images/location-logo.png" alt="" width="20" height="20"><span
-                style="padding-left: 3%; font-size: smaller">CDS 1024</span><br>
-              <span style="padding-left: 11.5%; font-size: smaller">665 Commonwealth Ave,</span>
-              <span style="padding-left: 11.5%; font-size: smaller">Boston, MA 02215</span>
-            </p>
+  <main>
+  <section id="about" class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <aside class="side">
+          <a class="bu-card" href="https://www.bu.edu/cs/" target="_blank" rel="noopener"><img src="images/web/bu-logo.svg" alt="Boston University" width="500" height="224"></a>
+        <img class="portrait" src="images/web/profile.jpg" alt="Portrait of Ankush Das" width="640" height="800">
+          <ul class="contact">
+            <li><a class="ext" style="--c:#4285f4" href="https://scholar.google.com/citations?user=yd-uFwMAAAAJ&hl=en" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v4L12 21l7-3.8v-4L12 17l-7-3.8z"/></svg></span>Google Scholar</a></li>
+            <li><a class="ext" style="--c:#0b5e9b" href="https://dblp.org/pid/161/2111.html" target="_blank" rel="noopener"><span class="ico logo"><img src="images/web/dblp-logo.png" alt="" width="104" height="112"></span>DBLP</a></li>
+            <li><a class="ext" style="--c:#b3262c" href="mailto:ankushd@bu.edu" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>ankushd [AT] bu [DOT] edu</a></li>
+            <li><span class="ext loc" style="--c:#2f855a"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="loc-text">CDS 1024<br>665 Commonwealth Ave<br>Boston, MA 02215</span></span></li>
+          </ul>
+        </aside>
+        <div>
+          <h1>Ankush Das</h1>
+          <p class="role">Assistant Professor, Department of Computer Science, Boston University<br>Part-Time Visiting Faculty, NVIDIA</p>
+          <div class="callout">
+            <p><strong>I am recruiting PhD students.</strong> My research is in programming languages, with applications to cryptographic protocols, distributed systems, and probabilistic and machine learning models.</p>
+            <p>Prospective students are encouraged to contact me directly and to <a href="https://www.bu.edu/cs/phd-program/admissions/" target="_blank" rel="noopener">apply to the Boston University CS PhD program</a>. <strong>Application deadline: December 1, 2026.</strong></p>
           </div>
-          <div class="column" style="width: 75%; float: left;">
-            <p style="text-align: justify;"><b>I am a tenure-track assistant professor in the Computer Science
-                Department
-                at Boston University and I am looking for motivated PhD students.</b>
-              My research interests are broadly in the area of programming languages, with applications in cryptographic
-              protocols,
-              distributed systems, and recently in probabilistic and machine learning models.</p>
-
-            <p style="text-align: justify;"><i>Interested in working with me? Please reach out to me directly and/or
-                apply to the
-                CS PhD program at Boston University.</i></p>
-
-            <!-- <p style="text-align: justify;">Details on how to apply:
-            <ul>
-              <li>Application deadline: December 15, 2023</li>
-              <li><a onclick="window.open(this.href); return false;" title="https://www.bu.edu/cs/phd-program/phd/"
-                  href="https://www.bu.edu/cs/phd-program/phd/" onkeypress="window.open(this.href); return false;"><span
-                    style="color: mediumblue;">PhD applications web info</span></a></li>
-              <li><a onclick="window.open(this.href); return false;"
-                  title="https://www.bu.edu/cs/phd-program/phd/faqs-about-graduate-admissions-financial-aid/"
-                  href="https://www.bu.edu/cs/phd-program/phd/faqs-about-graduate-admissions-financial-aid/"
-                  onkeypress="window.open(this.href); return false;"><span style="color: mediumblue;">Admissions FAQ
-                    page</span></a></li>
-              <li>Visit day: March 25, 2024</li>
-            </ul>
-
-            </p> -->
-
-            <p style="text-align: justify;">Until Dec 2023, I worked as an applied scientist at Amazon working in the
-              Automated Reasoning Group.
-              At Amazon, I worked on testing and verification of distributed protocols and proving security and privacy
-              of
-              distributed systems.</p>
-
-            <p style="text-align: justify;">I graduated with a PhD from Carnegie Mellon University in 2021 where I was
-              advised by <a onclick="window.open(this.href); return false;" title="https://www.cs.cmu.edu/~janh/"
-                href="https://www.cs.cmu.edu/~janh/" onkeypress="window.open(this.href); return false;"><span
-                  style="color: mediumblue;">Prof. Jan Hoffmann</span></a> and closely worked with <a
-                onclick="window.open(this.href); return false;" title="https://www.cs.cmu.edu/~fp/"
-                href="https://www.cs.cmu.edu/~fp/" onkeypress="window.open(this.href); return false;"><span
-                  style="color: mediumblue;">Prof. Frank Pfenning</span></a>. I am broadly interested in programming
-              languages with a specific focus on resource analysis, session types,
-              distributed protocols, and language design for smart contracts on the blockchain.</p>
-
-            <p style="text-align: justify;">I am the lead designer and developer of <a
-                onclick="window.open(this.href); return false;" title="https://www.nomos-lang.org/admin/overview"
-                href="https://www.nomos-lang.org/admin/overview"
-                onkeypress="window.open(this.href); return false;"><span style="color: crimson;">Nomos</span></a>, a
-              domain-specific language for implementing smart contracts. I have also designed <a
-                onclick="window.open(this.href); return false;" title="https://bitbucket.org/fpfenning/rast/src/master/"
-                href="https://bitbucket.org/fpfenning/rast/src/master/"
-                onkeypress="window.open(this.href); return false;"><span style="color: crimson;">Rast</span></a> along
-              with <a onclick="window.open(this.href); return false;" title="https://www.cs.cmu.edu/~fp"
-                href="https://www.cs.cmu.edu/~fp" onkeypress="window.open(this.href); return false;"><span
-                  style="color: mediumblue;">Prof. Frank Pfenning</span></a>, a language implementing resource-aware
-              session types with arithmetic refinements.</p>
-
-            <p style="text-align: justify;">Before joining CMU, I worked as a Research Fellow at <a
-                onclick="window.open(this.href); return false;"
-                title="https://www.microsoft.com/en-us/research/lab/microsoft-research-india/"
-                href="https://www.microsoft.com/en-us/research/lab/microsoft-research-india/"
-                onkeypress="window.open(this.href); return false;"><span style="color: crimson;">Microsoft Research,
-                  India</span></a> with <a onclick="window.open(this.href); return false;"
-                title="https://www.microsoft.com/en-us/research/people/akashl/"
-                href="https://www.microsoft.com/en-us/research/people/akashl/"
-                onkeypress="window.open(this.href); return false;"><span style="color: mediumblue;">Akash Lal</span></a>
-              where I developed an efficient method to perform precise alias analysis for C and C++ programs for Windows
-              driver modules to automatically infer safe null pointer dereferences.</p>
-
-            <p style="text-align: justify;">I completed my undergraduate at <a
-                onclick="window.open(this.href); return false;" title="https://www.iitb.ac.in"
-                href="https://www.iitb.ac.in" onkeypress="window.open(this.href); return false;"><span
-                  style="color: crimson;">IIT Bombay, India</span></a> in 2015 where I worked with <a
-                onclick="window.open(this.href); return false;" title="https://www.cse.iitb.ac.in/~supratik/"
-                href="https://www.cse.iitb.ac.in/~supratik/" onkeypress="window.open(this.href); return false;"><span
-                  style="color: mediumblue;">Prof. Supratik Chakraborty</span></a> and <a
-                onclick="window.open(this.href); return false;" title="https://www.cse.iitb.ac.in/~akshayss/"
-                href="https://www.cse.iitb.ac.in/~akshayss/" onkeypress="window.open(this.href); return false;"><span
-                  style="color: mediumblue;">Prof. Akshay S</span></a> on deciding termination of linear loop programs.
-            </p>
+          <div class="bio">
+          <p>My research primarily focuses on programming language foundations with applications to concurrent and distributed systems. More recently, my interests include language design, type systems, cost analysis, and verification for concurrent programs.</p>
+          <p>I am the lead designer and developer of <a href="https://www.nomos-lang.org/admin/overview" target="_blank" rel="noopener">Nomos</a>, a domain-specific language for smart contracts, and co-designed <a href="https://bitbucket.org/fpfenning/rast/src/master/" target="_blank" rel="noopener">Rast</a>, a language for resource-aware session types with arithmetic refinements, with <a href="https://www.cs.cmu.edu/~fp/" target="_blank" rel="noopener">Prof. Frank Pfenning</a>.</p>
+          <p>Before joining Boston University, I was an Applied Scientist at Amazon and previously a Research Fellow at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-india/" target="_blank" rel="noopener">Microsoft Research India</a>. I received my PhD from Carnegie Mellon University in 2021, advised by <a href="https://www.cs.cmu.edu/~janh/" target="_blank" rel="noopener">Prof. Jan Hoffmann</a>, and my undergraduate degree from <a href="https://www.iitb.ac.in" target="_blank" rel="noopener">IIT Bombay</a> in 2015.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="news" class="bg-light">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-10 mx-auto">
-          <h2 style="padding-bottom: 2%;">Latest News</h2>
-          <table style="width:100%">
-            <colgroup>
-              <col span="1" style="width: 10%;">
-              <col span="1" style="width: 90%;">
-            </colgroup>
-
-            <tr>
-              <td valign="top">Aug 2025</td>
-              <td style="text-align: justify;">Our submission <b>Practical Refinement Session Type Inference</b>
-                has been accepted to ESOP 2026.
-            </tr>
-
-            <tr>
-              <td valign="top">May 2025</td>
-              <td style="text-align: justify;">My undergraduate student <b>Toby Ueno</b> has graduated from
-                Boston University! He is joining University of Edinburgh to pursue his PhD. Best of luck!
-            </tr>
-
-            <tr>
-              <td valign="top">Apr 2025</td>
-              <td style="text-align: justify;">Our submission <b>Probabilistic Refinement Session Types</b> has been
-                accepted to PLDI 2025. Super excited about my first publication as an advisor! Also my first paper at
-                PLDI!
-            </tr>
-
-            <tr>
-              <td valign="top">Jun 2024</td>
-              <td style="text-align: justify;">Excited to host <b>Oregon Programming Language Summer
-                  School (OPLSS)</b> at Boston University!
-            </tr>
-
-            <tr>
-              <td valign="top">Jan 2024</td>
-              <td style="text-align: justify;">Our paper <b>Parametric Subtyping for Structural Parametric
-                  Polymorphism</b> has been recognized with a <span style="color: crimson;"><b>distinguished paper
-                    award</span></b> at POPL 2024!
-            </tr>
-          </table>
-        </div>
-      </div>
+  <section id="news" class="alt">
+    <div class="wrap">
+      <h2 class="section-title">Latest News</h2>
+      <ul class="news">
+        <li><time>Nov 2026</time><div>Our paper <strong>Fractional Permission Session Types</strong> has been accepted to POPL 2027!</div></li>
+        <li><time>Jun 2026</time><div>Excited to share two workshop papers at <strong>PLDI 2026</strong>: <strong>Testing LLM-Generated Distributed Protocol Code</strong> (with Brendan Coyne) at PAgE, and <strong>Parametric Choreographies for Distributed Programming</strong> (with John Liagouris) at CP.</div></li>
+        <li><time>Jun 2026</time><div>I will be attending <strong>PLDI 2026</strong> in Boulder, CO! Looking forward to seeing you all there!</div></li>
+        <li hidden><time>Aug 2025</time><div>Our submission <b>Practical Refinement Session Type Inference</b> has been accepted to ESOP 2026.</div></li>
+        <li hidden><time>May 2025</time><div>My undergraduate student <b>Toby Ueno</b> has graduated from Boston University! He is joining University of Edinburgh to pursue his PhD. Best of luck!</div></li>
+        <li hidden><time>Apr 2025</time><div>Our submission <b>Probabilistic Refinement Session Types</b> has been accepted to PLDI 2025. Super excited about my first publication as an advisor! Also my first paper at PLDI!</div></li>
+        <li hidden><time>Jun 2024</time><div>Excited to host <b>Oregon Programming Language Summer School (OPLSS)</b> at Boston University!</div></li>
+        <li hidden><time>Jan 2024</time><div>Our paper <b>Parametric Subtyping for Structural Parametric Polymorphism</b> has been recognized with a <span class="award">distinguished paper award</span> at POPL 2024!</div></li>
+      </ul>
+      <button class="more-btn" id="news-more" aria-expanded="false">Show older news</button>
     </div>
   </section>
-
 
   <section id="publications">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-10 mx-auto">
-          <h2 style="padding-bottom: 2%;">Publications</h2>
-
-          <h5>
-            <span style="color: black;">
-              24. Practical Refinement Session Type Inference
-            </span>
-          </h5>
-          <h6>ESOP 2026</h6>
-          <p style="padding-bottom: 1.5%;">
-            Toby Ueno and <strong>Ankush Das</strong>.<br>
-            <i>In Proceedings of the 35th European Symposium on Programming.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/esop26.pdf" href="docs/esop26.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              23. Probabilistic Refinement Session Types
-            </span>
-          </h5>
-          <h6>PLDI 2025</h6>
-          <p style="padding-bottom: 1.5%;">
-            Qiancheng Fu, <strong>Ankush Das</strong>, and Marco Gaboardi.<br>
-            <i>In Proceedings of the 46th ACM SIGPLAN Conference on Programming Language Design and
-              Implementation.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/pldi25.pdf" href="docs/pldi25.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              22. Parametric Subtyping for Structural Parametric Polymorphism
-            </span>
-          </h5>
-          <h6>POPL 2024</h6>
-          <p style="padding-bottom: 1.5%;">
-            Henry DeYoung, Andreia Mordido, Frank Pfenning, and <strong>Ankush Das</strong>.<br>
-            <i>In Proceedings of the 51st ACM SIGPLAN Symposium on Principles of Programming Languages.</i><br>
-            <span style="color: crimson;"><b>Distinguished paper award</span></b><br>
-            <a onclick="window.open(this.href); return false;" title="docs/popl24.pdf" href="docs/popl24.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-
-          <h5>
-            <span style="color: black;">
-              21. Automated Analyses of IOT Event Monitoring Systems
-            </span>
-          </h5>
-          <h6>CAV 2023 (Industrial Experience Report)</h6>
-          <p style="padding-bottom: 1.5%;">
-            Andrew Apicelli, Sam Bayless, <strong>Ankush Das</strong>, Andrew Gacek, Dhiva Jaganathan, Saswat Padhi,
-            Vaibhav Sharma, Michael W. Whalen, and Raveesh Yadav.<br>
-            <i>In Proceedings of the 35th International Conference on Computer Aided Verification.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/cav23.pdf" href="docs/cav23.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              20. Probabilistic Resource-Aware Session Types
-            </span>
-          </h5>
-          <h6>POPL 2023</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Di Wang and Jan Hoffmann.<br>
-            <i>In Proceedings of the 50th ACM SIGPLAN Symposium on Principles of Programming Languages.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/popl23.pdf" href="docs/popl23.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="https://www.youtube.com/watch?v=6J0l8e4g3lE"
-              href="https://www.youtube.com/watch?v=6J0l8e4g3lE" onkeypress="window.open(this.href); return false;"
-              target="_blank"><button type="button" class="btn btn-success btn-sm"
-                style="line-height: 1.2">video</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              <a onclick="window.open(this.href); return false;" title="https://lmcs.episciences.org/8954"
-                href="https://lmcs.episciences.org/8954" onkeypress="window.open(this.href); return false;">19. Rast: A
-                Language for Resource-Aware Session Types</a>
-            </span>
-          </h5>
-          <h6>LMCS 2022</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Frank Pfenning.<br>
-            <i>Logical Methods in Computer Science, Volume 18, Issue 1.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/lmcs22.pdf" href="docs/lmcs22.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              <a onclick="window.open(this.href); return false;" title="https://dl.acm.org/doi/10.1145/3539656"
-                href="https://dl.acm.org/doi/10.1145/3539656" onkeypress="window.open(this.href); return false;">18.
-                Nested Session Types</a>
-            </span>
-          </h5>
-          <h6>TOPLAS 2022</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Henry DeYoung, Andreia Mordido, and Frank Pfenning.<br>
-            <i>ACM Transactions on Programming Languages and Systems, Volume 44, Issue 3.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/toplas22.pdf" href="docs/toplas22.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              <a onclick="window.open(this.href); return false;"
-                title="https://link.springer.com/chapter/10.1007/978-3-030-99336-8_16"
-                href="https://link.springer.com/chapter/10.1007/978-3-030-99336-8_16"
-                onkeypress="window.open(this.href); return false;">17. Polarized Subtyping</a>
-            </span>
-          </h5>
-          <h6>ESOP 2022</h6>
-          <p style="padding-bottom: 1.5%;">
-            Zeeshan Lakhani, <strong>Ankush Das</strong>, Henry DeYoung, Andreia Mordido, Frank Pfenning.<br>
-            <i>In Proceedings of the 31st European Symposium on Programming.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/esop22.pdf" href="docs/esop22.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              <a onclick="window.open(this.href); return false;"
-                title="https://link.springer.com/chapter/10.1007/978-3-030-72019-3_7"
-                href="https://link.springer.com/chapter/10.1007/978-3-030-72019-3_7"
-                onkeypress="window.open(this.href); return false;">16. Nested Session Types</a>
-            </span>
-          </h5>
-          <h6>ESOP 2021</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Henry DeYoung, Andreia Mordido and Frank Pfenning.<br>
-            <i>In Proceedings of the 30th European Symposium on Programming.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/esop21.pdf" href="docs/esop21.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/esop21-tr.pdf" href="docs/esop21-tr.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-success btn-sm" style="line-height: 1.2">tech report</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              <a onclick="window.open(this.href); return false;"
-                title="https://www.computer.org/csdl/proceedings-article/csf/2021/760700a111/1pmB5k9TBhS"
-                href="https://www.computer.org/csdl/proceedings-article/csf/2021/760700a111/1pmB5k9TBhS"
-                onkeypress="window.open(this.href); return false;">15. Resource-Aware Session Types for Digital
-                Contracts</a>
-            </span>
-          </h5>
-          <h6>CSF 2021</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Stephanie Balzer, Jan Hoffmann, Frank Pfenning and Ishani Santurkar.<br>
-            <i>In Proceedings of the 34th IEEE Computer Security Foundations Symposium.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/csf21.pdf" href="docs/csf21.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="https://www.youtube.com/watch?v=tSwsjSYMSQ8"
-              href="https://www.youtube.com/watch?v=tSwsjSYMSQ8" onkeypress="window.open(this.href); return false;"
-              target="_blank"><button type="button" class="btn btn-success btn-sm"
-                style="line-height: 1.2">video</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              14. Exact and Linear-Time Gas-Cost Analysis
-            </span>
-          </h5>
-          <h6>SAS 2020</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Shaz Qadeer.<br>
-            <i>In Proceedings of the 27th International Static Analysis Symposium.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/move20.pdf" href="docs/move20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/SAS20.pdf" href="docs/SAS20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-danger btn-sm" style="line-height: 1.2">slides</button></a>
-            <a onclick="window.open(this.href); return false;" title="https://www.youtube.com/watch?v=Gj6G2exUtPk"
-              href="https://www.youtube.com/watch?v=Gj6G2exUtPk" onkeypress="window.open(this.href); return false;"
-              target="_blank"><button type="button" class="btn btn-success btn-sm"
-                style="line-height: 1.2">video</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              <a onclick="window.open(this.href); return false;" title="https://dl.acm.org/doi/10.1145/3414080.3414087"
-                href="https://dl.acm.org/doi/10.1145/3414080.3414087"
-                onkeypress="window.open(this.href); return false;">13. Verified Linear Session-Typed Concurrent
-                Programming</a>
-            </span>
-          </h5>
-          <h6>PPDP 2020</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Frank Pfenning.<br>
-            <i>In Proceedings of the 22nd International Symposium on Principles and Practice of Declarative
-              Programming.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/verify20.pdf" href="docs/verify20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/PPDP20.pdf" href="docs/PPDP20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-danger btn-sm" style="line-height: 1.2">slides</button></a>
-          </p>
-
-          <h5>
-            <span style="color: black;">
-              <a onclick="window.open(this.href); return false;"
-                title="https://drops.dagstuhl.de/opus/volltexte/2020/12825/"
-                href="https://drops.dagstuhl.de/opus/volltexte/2020/12825/"
-                onkeypress="window.open(this.href); return false;">12. Session Types with Arithmetic Refinements</a>
-            </span>
-          </h5>
-          <h6>CONCUR 2020</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Frank Pfenning.<br>
-            <i>In Proceedings of the 31st International Conference on Concurrency Theory.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/tpeq20.pdf" href="docs/tpeq20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/CONCUR20.pdf" href="docs/CONCUR20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-danger btn-sm" style="line-height: 1.2">slides</button></a>
-            <a onclick="window.open(this.href); return false;" title="https://youtu.be/q9KyGheVHXg?t=57"
-              href="https://youtu.be/q9KyGheVHXg?t=57" onkeypress="window.open(this.href); return false;"
-              target="_blank"><button type="button" class="btn btn-success btn-sm"
-                style="line-height: 1.2">teaser</button></a>
-            <a onclick="window.open(this.href); return false;" title="https://youtu.be/GfGJj_FnBws?t=1573"
-              href="https://youtu.be/GfGJj_FnBws?t=1573" onkeypress="window.open(this.href); return false;"
-              target="_blank"><button type="button" class="btn btn-success btn-sm"
-                style="line-height: 1.2">video</button></a>
-          </p>
-
-
-
-          <h5>
-            <a onclick="window.open(this.href); return false;"
-              title="https://drops.dagstuhl.de/opus/volltexte/2020/12355/"
-              href="https://drops.dagstuhl.de/opus/volltexte/2020/12355/"
-              onkeypress="window.open(this.href); return false;">11. Rast: Resource-Aware Session Types with Arithmetic
-              Refinements</a>
-          </h5>
-          <h6>FSCD 2020</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Frank Pfenning.<br>
-            <i>In Proceedings of the 5th International Conference on Formal Structures for Computation and
-              Deduction.</i><br>
-            <span style="color: crimson;"><b>Best system decription paper award by a junior researcher</span></b><br>
-            <a onclick="window.open(this.href); return false;" title="docs/rast20.pdf" href="docs/rast20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/FSCD20.pdf" href="docs/FSCD20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-danger btn-sm" style="line-height: 1.2">slides</button></a>
-            <a onclick="window.open(this.href); return false;"
-              title="https://bitbucket.org/fpfenning/rast/src/master/rast/"
-              href="https://bitbucket.org/fpfenning/rast/src/master/rast/"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-success btn-sm" style="line-height: 1.2">code</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;" title="https://arxiv.org/abs/2001.04439"
-              href="https://arxiv.org/abs/2001.04439" onkeypress="window.open(this.href); return false;">10. Session
-              Types with Arithmetic Refinements and Their Application to Work Analysis</a>
-          </h5>
-          <h6>arXiv Preprint: 2001.04439 [cs.PL]</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Frank Pfenning.<br>
-            <a onclick="window.open(this.href); return false;" title="docs/refine20.pdf" href="docs/refine20.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;" title="https://dl.acm.org/doi/10.1145/3236786"
-              href="https://dl.acm.org/doi/10.1145/3236786" onkeypress="window.open(this.href); return false;">9.
-              Parallel Complexity Analysis with Temporal Session Types</a>
-          </h5>
-          <h6>ICFP 2018</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Jan Hoffmann and Frank Pfenning.<br>
-            <i>In 23rd International Conference on Functional Programming.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/icfp18.pdf" href="docs/icfp18.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/ICFP18-web.pdf" href="docs/ICFP18-web.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-danger btn-sm" style="line-height: 1.2">slides</button></a>
-            <a onclick="window.open(this.href); return false;" title="https://www.youtube.com/watch?v=suPtpZLwuK4"
-              href="https://www.youtube.com/watch?v=suPtpZLwuK4" onkeypress="window.open(this.href); return false;"
-              target="_blank"><button type="button" class="btn btn-success btn-sm"
-                style="line-height: 1.2">video</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;" title="https://dl.acm.org/doi/10.1145/3209108.3209146"
-              href="https://dl.acm.org/doi/10.1145/3209108.3209146"
-              onkeypress="window.open(this.href); return false;">8. Work Analysis with Resource-Aware Session Types</a>
-          </h5>
-          <h6>LICS 2018</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Jan Hoffmann and Frank Pfenning.<br>
-            <i>In Proceedings of the 33rd Annual ACM/IEEE Symposium on Logic in Computer Science.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/work18.pdf" href="docs/work18.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/LICS18.pdf" href="docs/LICS18.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-danger btn-sm" style="line-height: 1.2">slides</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/lics18-tr.pdf" href="docs/lics18-tr.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-success btn-sm" style="line-height: 1.2">tech report</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;"
-              title="https://drops.dagstuhl.de/opus/volltexte/2017/7802/"
-              href="https://drops.dagstuhl.de/opus/volltexte/2017/7802/"
-              onkeypress="window.open(this.href); return false;">7. On Petri Nets with Hierarchical Special Arcs</a>
-          </h5>
-          <h6>CONCUR 2017</h6>
-          <p style="padding-bottom: 1.5%;">
-            S. Akshay, Supratik Chakraborty, <strong>Ankush Das</strong>, Vishal Jagannath and Sai Sandeep.<br>
-            <i>In Proceedings of the 28th International Conference on Concurrency Theory.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/concur17.pdf" href="docs/concur17.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/concur17-tr.pdf" href="docs/concur17-tr.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-success btn-sm" style="line-height: 1.2">tech report</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;"
-              title="https://link.springer.com/chapter/10.1007/978-3-319-68167-2_2"
-              href="https://link.springer.com/chapter/10.1007/978-3-319-68167-2_2"
-              onkeypress="window.open(this.href); return false;">6. Precise Null Pointer Analysis Through Global Value
-              Numbering</a>
-          </h5>
-          <h6>ATVA 2017</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Akash Lal.<br>
-            <i>In Proceedings of the 15th International Symposium on Automated Technology for Verification and
-              Analysis.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/atva17.pdf" href="docs/atva17.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;"
-              title="https://link.springer.com/chapter/10.1007/978-3-662-54577-5_11"
-              href="https://link.springer.com/chapter/10.1007/978-3-662-54577-5_11"
-              onkeypress="window.open(this.href); return false;">5. ML for ML: Learning Cost Semantics by Experiment</a>
-          </h5>
-          <h6>TACAS 2017</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Jan Hoffmann.<br>
-            <i>In Proceedings of the 23rd International Conference on Tools and Algorithms for the Construction and
-              Analysis of Systems.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/tacas17proceedings.pdf"
-              href="docs/tacas17proceedings.pdf" onkeypress="window.open(this.href); return false;"
-              target="_blank"><button type="button" class="btn btn-info btn-sm"
-                style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/TACAS17_Pres.pdf"
-              href="docs/TACAS17_Pres.pdf" onkeypress="window.open(this.href); return false;" target="_blank"><button
-                type="button" class="btn btn-danger btn-sm" style="line-height: 1.2">slides</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/tacas17.pdf" href="docs/tacas17.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-success btn-sm" style="line-height: 1.2">tech report</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;" title="https://dl.acm.org/doi/10.1145/3009837.3009842"
-              href="https://dl.acm.org/doi/10.1145/3009837.3009842"
-              onkeypress="window.open(this.href); return false;">4. Towards Automatic Resource Bound Analysis for
-              OCaml</a>
-          </h5>
-          <h6>POPL 2017</h6>
-          <p style="padding-bottom: 1.5%;">
-            Jan Hoffmann, <strong>Ankush Das</strong> and Shu-Chun Weng.<br>
-            <i>In Proceedings of the 44th ACM SIGPLAN Symposium on Principles of Programming Languages.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/popl17.pdf" href="docs/popl17.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-            <a onclick="window.open(this.href); return false;" title="docs/popl17-tr.pdf" href="docs/popl17-tr.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-success btn-sm" style="line-height: 1.2">tech report</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;" title="http://lola.cse.buffalo.edu/"
-              href="http://lola.cse.buffalo.edu/" onkeypress="window.open(this.href); return false;">3. Learning Cost
-              Semantics for Modeling Running Time of OCaml Programs</a>
-          </h5>
-          <h6>LOLA 2016</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong> and Jan Hoffmann.<br>
-            <i>Workshop on Syntax and Semantics of Low-Level Languages</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/lola16.pdf" href="docs/lola16.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;"
-              title="https://link.springer.com/chapter/10.1007%2F978-3-319-21690-4_19"
-              href="https://link.springer.com/chapter/10.1007%2F978-3-319-21690-4_19"
-              onkeypress="window.open(this.href); return false;">2. Angelic Verification: Precise Verification Modulo
-              Unknowns</a>
-          </h5>
-          <h6>CAV 2015</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Shuvendu K. Lahiri, Akash Lal, Yi Li.<br>
-            <i>In Proceedings of the 27th International Conference on Computer Aided Verification.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/cav15.pdf" href="docs/cav15.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-
-          <h5>
-            <a onclick="window.open(this.href); return false;"
-              title="https://link.springer.com/chapter/10.1007/978-3-319-17142-5_31"
-              href="https://link.springer.com/chapter/10.1007/978-3-319-17142-5_31"
-              onkeypress="window.open(this.href); return false;">1. On Pure Nash Equilibria in Stochastic Games</a>
-          </h5>
-          <h6>TAMC 2015</h6>
-          <p style="padding-bottom: 1.5%;">
-            <strong>Ankush Das</strong>, Shankara Narayanan Krishna, Lakshmi Manasa, Ashutosh Trivedi, Dominik
-            Wojtczak.<br>
-            <i>In Proceedings of the 12th Annual Conference on Theory and Applications of Models of Computation.</i><br>
-            <a onclick="window.open(this.href); return false;" title="docs/tamc15.pdf" href="docs/tamc15.pdf"
-              onkeypress="window.open(this.href); return false;" target="_blank"><button type="button"
-                class="btn btn-info btn-sm" style="line-height: 1.2">PDF</button></a>
-          </p>
-        </div>
+    <div class="wrap">
+      <h2 class="section-title">Publications</h2>
+      <div class="filters" role="group" aria-label="Filter publications">
+        <button class="filter" data-filter="all" aria-pressed="true">All (27)</button>
+        <button class="filter" data-filter="conference" aria-pressed="false">Conference</button>
+        <button class="filter" data-filter="journal" aria-pressed="false">Journal</button>
+        <button class="filter" data-filter="workshop" aria-pressed="false">Workshop</button>
+        <button class="filter" data-filter="preprint" aria-pressed="false">Preprint</button>
+      </div>
+      <div class="year-group"><h3 class="year">2027</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">27</div>
+          <div>
+            <h4 class="pub-title">Fractional Permission Session Types</h4>
+            <p class="pub-authors">Selene Wu and <strong>Ankush Das</strong>.</p>
+            <p class="pub-venue"><span class="badge">POPL 2027</span>54th ACM SIGPLAN Symposium on Principles of Programming Languages.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/popl27.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2026</h3>
+        <article class="pub" data-type="workshop">
+          <div class="pub-num">26</div>
+          <div>
+            <h4 class="pub-title"><a href="https://pldi26.sigplan.org/home/cp-2026" target="_blank" rel="noopener">Parametric Choreographies for Distributed Programming</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and John Liagouris.</p>
+            <p class="pub-venue"><span class="badge">CP 2026</span>Workshop on Choreographic Programming, co-located with PLDI 2026.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/cp26.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="workshop">
+          <div class="pub-num">25</div>
+          <div>
+            <h4 class="pub-title"><a href="https://pldi26.sigplan.org/details/page-2026-papers/5/Testing-LLM-Generated-Distributed-Protocol-Code" target="_blank" rel="noopener">Testing LLM-Generated Distributed Protocol Code</a></h4>
+            <p class="pub-authors">Brendan Coyne and <strong>Ankush Das</strong>.</p>
+            <p class="pub-venue"><span class="badge">PAgE 2026</span>Workshop on Principles of Agentic Engineering, co-located with PLDI 2026.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/page26.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="https://doi.org/10.1145/3819802.3820581" target="_blank" rel="noopener">DOI</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">24</div>
+          <div>
+            <h4 class="pub-title">Practical Refinement Session Type Inference</h4>
+            <p class="pub-authors">Toby Ueno and <strong>Ankush Das</strong>.</p>
+            <p class="pub-venue"><span class="badge">ESOP 2026</span>35th European Symposium on Programming.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/esop26.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2025</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">23</div>
+          <div>
+            <h4 class="pub-title">Probabilistic Refinement Session Types</h4>
+            <p class="pub-authors">Qiancheng Fu, <strong>Ankush Das</strong>, and Marco Gaboardi.</p>
+            <p class="pub-venue"><span class="badge">PLDI 2025</span>46th ACM SIGPLAN Conference on Programming Language Design and Implementation.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/pldi25.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2024</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">22</div>
+          <div>
+            <h4 class="pub-title">Parametric Subtyping for Structural Parametric Polymorphism</h4>
+            <p class="pub-authors">Henry DeYoung, Andreia Mordido, Frank Pfenning, and <strong>Ankush Das</strong>.</p>
+            <p class="pub-venue"><span class="badge">POPL 2024</span>51st ACM SIGPLAN Symposium on Principles of Programming Languages.<br><span class="award">Distinguished paper award</span></p>
+            <div class="pub-links"><a class="chip primary" href="docs/popl24.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2023</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">21</div>
+          <div>
+            <h4 class="pub-title">Automated Analyses of IOT Event Monitoring Systems</h4>
+            <p class="pub-authors">Andrew Apicelli, Sam Bayless, <strong>Ankush Das</strong>, Andrew Gacek, Dhiva Jaganathan, Saswat Padhi, Vaibhav Sharma, Michael W. Whalen, and Raveesh Yadav.</p>
+            <p class="pub-venue"><span class="badge">CAV 2023 (Industrial Experience Report)</span>35th International Conference on Computer Aided Verification.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/cav23.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">20</div>
+          <div>
+            <h4 class="pub-title">Probabilistic Resource-Aware Session Types</h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Di Wang and Jan Hoffmann.</p>
+            <p class="pub-venue"><span class="badge">POPL 2023</span>50th ACM SIGPLAN Symposium on Principles of Programming Languages.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/popl23.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="https://www.youtube.com/watch?v=6J0l8e4g3lE" target="_blank" rel="noopener">video</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2022</h3>
+        <article class="pub" data-type="journal">
+          <div class="pub-num">19</div>
+          <div>
+            <h4 class="pub-title"><a href="https://lmcs.episciences.org/8954" target="_blank" rel="noopener">Rast: A Language for Resource-Aware Session Types</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">LMCS 2022</span>Logical Methods in Computer Science, Volume 18, Issue 1.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/lmcs22.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="journal">
+          <div class="pub-num">18</div>
+          <div>
+            <h4 class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3539656" target="_blank" rel="noopener">Nested Session Types</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Henry DeYoung, Andreia Mordido, and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">TOPLAS 2022</span>ACM Transactions on Programming Languages and Systems, Volume 44, Issue 3.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/toplas22.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">17</div>
+          <div>
+            <h4 class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-030-99336-8_16" target="_blank" rel="noopener">Polarized Subtyping</a></h4>
+            <p class="pub-authors">Zeeshan Lakhani, <strong>Ankush Das</strong>, Henry DeYoung, Andreia Mordido, Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">ESOP 2022</span>31st European Symposium on Programming.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/esop22.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2021</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">16</div>
+          <div>
+            <h4 class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-030-72019-3_7" target="_blank" rel="noopener">Nested Session Types</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Henry DeYoung, Andreia Mordido and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">ESOP 2021</span>30th European Symposium on Programming.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/esop21.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/esop21-tr.pdf" target="_blank" rel="noopener">tech report</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">15</div>
+          <div>
+            <h4 class="pub-title"><a href="https://www.computer.org/csdl/proceedings-article/csf/2021/760700a111/1pmB5k9TBhS" target="_blank" rel="noopener">Resource-Aware Session Types for Digital Contracts</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Stephanie Balzer, Jan Hoffmann, Frank Pfenning and Ishani Santurkar.</p>
+            <p class="pub-venue"><span class="badge">CSF 2021</span>34th IEEE Computer Security Foundations Symposium.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/csf21.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="https://www.youtube.com/watch?v=tSwsjSYMSQ8" target="_blank" rel="noopener">video</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2020</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">14</div>
+          <div>
+            <h4 class="pub-title">Exact and Linear-Time Gas-Cost Analysis</h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Shaz Qadeer.</p>
+            <p class="pub-venue"><span class="badge">SAS 2020</span>27th International Static Analysis Symposium.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/move20.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/SAS20.pdf" target="_blank" rel="noopener">slides</a><a class="chip" href="https://www.youtube.com/watch?v=Gj6G2exUtPk" target="_blank" rel="noopener">video</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">13</div>
+          <div>
+            <h4 class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3414080.3414087" target="_blank" rel="noopener">Verified Linear Session-Typed Concurrent Programming</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">PPDP 2020</span>22nd International Symposium on Principles and Practice of Declarative Programming.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/verify20.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/PPDP20.pdf" target="_blank" rel="noopener">slides</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">12</div>
+          <div>
+            <h4 class="pub-title"><a href="https://drops.dagstuhl.de/opus/volltexte/2020/12825/" target="_blank" rel="noopener">Session Types with Arithmetic Refinements</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">CONCUR 2020</span>31st International Conference on Concurrency Theory.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/tpeq20.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/CONCUR20.pdf" target="_blank" rel="noopener">slides</a><a class="chip" href="https://youtu.be/q9KyGheVHXg?t=57" target="_blank" rel="noopener">teaser</a><a class="chip" href="https://youtu.be/GfGJj_FnBws?t=1573" target="_blank" rel="noopener">video</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">11</div>
+          <div>
+            <h4 class="pub-title"><a href="https://drops.dagstuhl.de/opus/volltexte/2020/12355/" target="_blank" rel="noopener">Rast: Resource-Aware Session Types with Arithmetic Refinements</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">FSCD 2020</span>5th International Conference on Formal Structures for Computation and Deduction.<br><span class="award">Best system description paper award by a junior researcher</span></p>
+            <div class="pub-links"><a class="chip primary" href="docs/rast20.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/FSCD20.pdf" target="_blank" rel="noopener">slides</a><a class="chip" href="https://bitbucket.org/fpfenning/rast/src/master/rast/" target="_blank" rel="noopener">code</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="preprint">
+          <div class="pub-num">10</div>
+          <div>
+            <h4 class="pub-title"><a href="https://arxiv.org/abs/2001.04439" target="_blank" rel="noopener">Session Types with Arithmetic Refinements and Their Application to Work Analysis</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">arXiv Preprint: 2001.04439 [cs.PL]</span></p>
+            <div class="pub-links"><a class="chip primary" href="docs/refine20.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2018</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">9</div>
+          <div>
+            <h4 class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3236786" target="_blank" rel="noopener">Parallel Complexity Analysis with Temporal Session Types</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Jan Hoffmann and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">ICFP 2018</span>23rd International Conference on Functional Programming.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/icfp18.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/ICFP18-web.pdf" target="_blank" rel="noopener">slides</a><a class="chip" href="https://www.youtube.com/watch?v=suPtpZLwuK4" target="_blank" rel="noopener">video</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">8</div>
+          <div>
+            <h4 class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3209108.3209146" target="_blank" rel="noopener">Work Analysis with Resource-Aware Session Types</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Jan Hoffmann and Frank Pfenning.</p>
+            <p class="pub-venue"><span class="badge">LICS 2018</span>33rd Annual ACM/IEEE Symposium on Logic in Computer Science.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/work18.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/LICS18.pdf" target="_blank" rel="noopener">slides</a><a class="chip" href="docs/lics18-tr.pdf" target="_blank" rel="noopener">tech report</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2017</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">7</div>
+          <div>
+            <h4 class="pub-title"><a href="https://drops.dagstuhl.de/opus/volltexte/2017/7802/" target="_blank" rel="noopener">On Petri Nets with Hierarchical Special Arcs</a></h4>
+            <p class="pub-authors">S. Akshay, Supratik Chakraborty, <strong>Ankush Das</strong>, Vishal Jagannath and Sai Sandeep.</p>
+            <p class="pub-venue"><span class="badge">CONCUR 2017</span>28th International Conference on Concurrency Theory.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/concur17.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/concur17-tr.pdf" target="_blank" rel="noopener">tech report</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">6</div>
+          <div>
+            <h4 class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-319-68167-2_2" target="_blank" rel="noopener">Precise Null Pointer Analysis Through Global Value Numbering</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Akash Lal.</p>
+            <p class="pub-venue"><span class="badge">ATVA 2017</span>15th International Symposium on Automated Technology for Verification and Analysis.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/atva17.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">5</div>
+          <div>
+            <h4 class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-662-54577-5_11" target="_blank" rel="noopener">ML for ML: Learning Cost Semantics by Experiment</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Jan Hoffmann.</p>
+            <p class="pub-venue"><span class="badge">TACAS 2017</span>23rd International Conference on Tools and Algorithms for the Construction and Analysis of Systems.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/tacas17proceedings.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/TACAS17_Pres.pdf" target="_blank" rel="noopener">slides</a><a class="chip" href="docs/tacas17.pdf" target="_blank" rel="noopener">tech report</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">4</div>
+          <div>
+            <h4 class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3009837.3009842" target="_blank" rel="noopener">Towards Automatic Resource Bound Analysis for OCaml</a></h4>
+            <p class="pub-authors">Jan Hoffmann, <strong>Ankush Das</strong> and Shu-Chun Weng.</p>
+            <p class="pub-venue"><span class="badge">POPL 2017</span>44th ACM SIGPLAN Symposium on Principles of Programming Languages.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/popl17.pdf" target="_blank" rel="noopener">PDF</a><a class="chip" href="docs/popl17-tr.pdf" target="_blank" rel="noopener">tech report</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2016</h3>
+        <article class="pub" data-type="workshop">
+          <div class="pub-num">3</div>
+          <div>
+            <h4 class="pub-title"><a href="http://lola.cse.buffalo.edu/" target="_blank" rel="noopener">Learning Cost Semantics for Modeling Running Time of OCaml Programs</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong> and Jan Hoffmann.</p>
+            <p class="pub-venue"><span class="badge">LOLA 2016</span>Workshop on Syntax and Semantics of Low-Level Languages</p>
+            <div class="pub-links"><a class="chip primary" href="docs/lola16.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="year-group"><h3 class="year">2015</h3>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">2</div>
+          <div>
+            <h4 class="pub-title"><a href="https://link.springer.com/chapter/10.1007%2F978-3-319-21690-4_19" target="_blank" rel="noopener">Angelic Verification: Precise Verification Modulo Unknowns</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Shuvendu K. Lahiri, Akash Lal, Yi Li.</p>
+            <p class="pub-venue"><span class="badge">CAV 2015</span>27th International Conference on Computer Aided Verification.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/cav15.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
+        <article class="pub" data-type="conference">
+          <div class="pub-num">1</div>
+          <div>
+            <h4 class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-319-17142-5_31" target="_blank" rel="noopener">On Pure Nash Equilibria in Stochastic Games</a></h4>
+            <p class="pub-authors"><strong>Ankush Das</strong>, Shankara Narayanan Krishna, Lakshmi Manasa, Ashutosh Trivedi, Dominik Wojtczak.</p>
+            <p class="pub-venue"><span class="badge">TAMC 2015</span>12th Annual Conference on Theory and Applications of Models of Computation.</p>
+            <div class="pub-links"><a class="chip primary" href="docs/tamc15.pdf" target="_blank" rel="noopener">PDF</a></div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="students" class="bg-light">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-10 mx-auto">
-          <h2 style="padding-bottom: 2%;">Students</h2>
-
-
-          <h4>Advised Students</h4>
-          <br>
-          <div class="row" style="width: 110%;">
-            <div class="col-lg-11 mx-auto">
-              <div class="column" style="width: 18%; float: left; margin-right: 50px;">
-                <figure>
-                  <img class="img-fluid" style="border-radius: 20%;" src="images/anthony-derossi.jpg" alt="">
-                  <figcaption style="text-align: center;"><b>Anthony DeRossi</b><br>1st year<br>PhD student
-                  </figcaption>
-                </figure>
-              </div>
-
-              <!-- <div class="column" style="width: 18%; float: left; margin-right: 50px;">
-                <figure>
-                  <img class="img-fluid" style="border-radius: 20%;" src="images/toby-ueno.jpg">
-                  <figcaption style="text-align: center;"><b>Toby Ueno</b><br>Undergraduate student</figcaption>
-                </figure>
-              </div> -->
-
-              <div class="column" style="width: 18%; float: left; margin-right: 50px;">
-                <figure>
-                  <img class="img-fluid" style="border-radius: 20%;" src="images/brendan-coyne.jpeg">
-                  <figcaption style="text-align: center;"><b>Brendan Coyne</b><br>Undergraduate student</figcaption>
-                </figure>
-              </div>
-
-            </div>
-          </div>
-
-          <h4>Collaborators and Mentored Students</h4>
-          At Boston University, I've had the privilege to work with and mentor a number of fantastic students.
-          <p></p>
-          <div class="row" style="width: 110%;">
-            <div class="col-lg-11 mx-auto">
-              <div class="column" style="width: 18%; float: left; margin-right: 50px;">
-                <figure>
-                  <img class="img-fluid" style="border-radius: 20%;" src="images/robin-fu.jpeg" alt="">
-                  <figcaption style="text-align: center;"><b>Qiancheng Fu</b><br>Final year<br>PhD student</figcaption>
-                </figure>
-              </div>
-
-              <div class="column" style="width: 18%; float: left; margin-right: 50px;">
-                <figure>
-                  <img class="img-fluid" style="border-radius: 20%;" src="images/june-wunder.png">
-                  <figcaption style="text-align: center;"><b>june wunder</b><br>4th year<br>PhD student</figcaption>
-                </figure>
-              </div>
-
-              <div class="column" style="width: 18%; float: left; margin-right: 50px;">
-                <figure>
-                  <img class="img-fluid" style="border-radius: 20%;" src="images/sam-buxbaum.jpg">
-                  <figcaption style="text-align: center;"><b>Sam Buxbaum</b><br>2nd year<br>PhD student</figcaption>
-                </figure>
-              </div>
-
-              <div class="column" style="width: 18%; float: left; margin-right: 50px;">
-                <figure>
-                  <img class="img-fluid" style="border-radius: 20%;" src="images/sakshi-sharma.jpg">
-                  <figcaption style="text-align: center;"><b>Sakshi Sharma</b><br>1st year<br>PhD student</figcaption>
-                </figure>
-              </div>
-            </div>
-          </div>
-
-          <h4>Former Students</h4>
-          <ul>
-            <li><a onclick="window.open(this.href); return false;" title="https://tobyueno.com/"
-                href="https://tobyueno.com/" onkeypress="window.open(this.href); return false;"><span
-                  style="color: mediumblue;">Toby Ueno</span></a> (now PhD student at University of Edinburgh)</li>
-          </ul>
-
+  <section id="students" class="alt">
+    <div class="wrap">
+      <h2 class="section-title">Current Students</h2>
+      <h3 class="group-title">Advised Students</h3>
+      <div class="people">
+          <div class="person"><img src="images/web/anthony-derossi.jpg" alt="Photo of Anthony DeRossi" loading="lazy" width="400" height="400"><b><a href="https://anthonyde.github.io/" target="_blank" rel="noopener">Anthony DeRossi</a></b><span>PhD student</span></div>
         </div>
-      </div>
+
+      <h3 class="group-title">Collaborators and Mentored Students</h3>
+      <p class="group-note">At Boston University, I&rsquo;ve had the privilege to work with and mentor a number of fantastic students.</p>
+      <div class="people">
+          <div class="person"><img src="images/web/june-wunder.jpg" alt="Photo of june wunder" loading="lazy" width="400" height="400"><b><a href="https://junewunder.com/" target="_blank" rel="noopener">june wunder</a></b><span>PhD student</span></div>
+          <div class="person"><img src="images/web/sam-buxbaum.jpg" alt="Photo of Sam Buxbaum" loading="lazy" width="400" height="400"><b><a href="https://sambux.org/" target="_blank" rel="noopener">Sam Buxbaum</a></b><span>PhD student</span></div>
+          <div class="person"><img src="images/web/sakshi-sharma.jpg" alt="Photo of Sakshi Sharma" loading="lazy" width="400" height="400"><b><a href="https://sites.bu.edu/casp/people/sakshi-sharma/" target="_blank" rel="noopener">Sakshi Sharma</a></b><span>PhD student</span></div>
+          <div class="person"><img src="images/web/jared-pincus.jpg" alt="Photo of Jared Pincus" loading="lazy" width="400" height="400"><b><a href="https://jaredpincus.com" target="_blank" rel="noopener">Jared Pincus</a></b><span>PhD student</span></div>
+        </div>
+
+      <h3 class="group-title">Former Students</h3>
+      <ul class="plain-list">
+        <li><a href="https://tobyueno.com/" target="_blank" rel="noopener">Toby Ueno</a> (undergraduate student, now PhD student at University of Edinburgh)</li>
+        <li>Brendan Coyne (undergraduate student)</li>
+        <li><a href="https://selene.foo/" target="_blank" rel="noopener">Selene Wu</a> (undergraduate student, now PhD student at New York University)</li>
+        <li><a href="https://qcfu-bu.github.io/" target="_blank" rel="noopener">Qiancheng Fu</a> (PhD student, now postdoc at Cornell University)</li>
+      </ul>
     </div>
   </section>
 
   <section id="teaching">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-10 mx-auto">
-          <h2 style="padding-bottom: 2%;">Teaching</h2>
-
-          <h5>CS 599: Programming Language Foundations for Concurrency</h5>
-          <p style="padding-bottom: 1.5%;">
-            <a onclick="window.open(this.href); return false;" title="courses/CS599-S25.html"
-              href="courses/CS599-S25.html" onkeypress="window.open(this.href); return false;"><span
-                style="color: mediumblue;">CS 599 A1, Spring 2025</span></a>.<br>
-            <a onclick="window.open(this.href); return false;" title="courses/CS599-S24.html"
-              href="courses/CS599-S24.html" onkeypress="window.open(this.href); return false;"><span
-                style="color: mediumblue;">CS 599 D1, Spring 2024</span></a>.
-          </p>
-
-
-          <h5>CS 320: Concepts of Programming Languages</a>
-          </h5>
-          <p style="padding-bottom: 1.5%;">
-            <a onclick="window.open(this.href); return false;" title="https://nmmull.github.io/CS320/landing/Fall-2025/"
-              href="https://nmmull.github.io/CS320/landing/Fall-2025/"
-              onkeypress="window.open(this.href); return false;"><span style="color: mediumblue;">CS 320, Fall
-                2025</span></a>.<br>
-            <a onclick="window.open(this.href); return false;" title="https://nmmull.github.io/CS320/landing/Fall-2024/"
-              href="https://nmmull.github.io/CS320/landing/Fall-2024/"
-              onkeypress="window.open(this.href); return false;"><span style="color: mediumblue;">CS 320, Fall
-                2024</span></a>.<br>
-          </p>
-
-          <h5>CS 599: Logic and Programming Languages
-          </h5>
-          <p style="padding-bottom: 1.5%;">
-            <a onclick="window.open(this.href); return false;" title="courses/CS599-S26.html"
-              href="courses/CS599-S26.html" onkeypress="window.open(this.href); return false;"><span
-                style="color: mediumblue;">CS 599 A1, Spring 2026</span></a>.<br>
-          </p>
-
+    <div class="wrap">
+      <h2 class="section-title">Teaching</h2>
+      <div class="courses">
+        <div class="course">
+          <h3>CS 599: Programming Language Foundations for Concurrency</h3>
+          <ul>
+            <li><a href="courses/CS599-S25.html">CS 599 A1, Spring 2025</a></li>
+            <li><a href="courses/CS599-S24.html">CS 599 D1, Spring 2024</a></li>
+          </ul>
+        </div>
+        <div class="course">
+          <h3>CS 320: Concepts of Programming Languages</h3>
+          <ul>
+            <li><a href="https://bu-cs320.github.io/cs320-f26/" target="_blank" rel="noopener">CS 320, Fall 2026</a></li>
+            <li><a href="https://nmmull.github.io/CS320/landing/Fall-2025/" target="_blank" rel="noopener">CS 320, Fall 2025</a></li>
+            <li><a href="https://nmmull.github.io/CS320/landing/Fall-2024/" target="_blank" rel="noopener">CS 320, Fall 2024</a></li>
+          </ul>
+        </div>
+        <div class="course">
+          <h3>CS 599: Logic and Programming Languages</h3>
+          <ul>
+            <li><a href="courses/CS599-S26.html">CS 599 A1, Spring 2026</a></li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
+  </main>
 
-  <!-- Footer -->
-  <footer class="py-5 bg-dark">
-    <div class="container">
-      <p class="m-0 text-center text-white">Copyright &copy; Ankush Das 2020. Template can be found <a
-          onclick="window.open(this.href); return false;" title="https://startbootstrap.com/templates/scrolling-nav/"
-          href="https://startbootstrap.com/templates/scrolling-nav/"
-          onkeypress="window.open(this.href); return false;"><span style="color:dodgerblue;">here</span></a>.</p>
-    </div>
-    <!-- /.container -->
+  <footer>
+    <div class="wrap">&copy; Ankush Das</div>
   </footer>
 
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Custom JavaScript for this theme -->
-  <script src="js/scrolling-nav.js"></script>
-
+  <script src="js/site.js"></script>
 </body>
-
 </html>
